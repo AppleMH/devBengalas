@@ -1,0 +1,5 @@
+[27552:27556:0126/111458.550:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[27552:27556:0126/111458.812:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[27552:27556:0126/111506.215:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[27352:27360:0126/111508.481:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C9CBC4E3B86C5044D00628759020B890 will be ignored
+[27552:27556:0126/112337.944:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

@@ -1,0 +1,18 @@
+[11912:37212:0126/024113.338:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[11912:37212:0126/024113.610:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[11912:37212:0126/024131.238:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[29176:25124:0126/024134.930:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-24AFCD19E5E8A746A5F81789F693E04D will be ignored
+[11912:37212:0126/035425.069:ERROR:device_event_log_impl.cc(196)] [03:54:24.766] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[32500:16924:0126/044151.380:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11912:3080:0126/044151.380:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11912:35084:0126/093034.172:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11912:37212:0126/093040.049:ERROR:device_event_log_impl.cc(196)] [09:30:39.820] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11912:37212:0126/093729.890:ERROR:device_event_log_impl.cc(196)] [09:37:29.880] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11912:37212:0126/093732.786:ERROR:device_event_log_impl.cc(196)] [09:37:32.676] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11912:37212:0126/093839.463:ERROR:device_event_log_impl.cc(196)] [09:38:39.258] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11912:37212:0126/094621.610:ERROR:device_event_log_impl.cc(196)] [09:46:21.562] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11912:37212:0126/095353.249:ERROR:device_event_log_impl.cc(196)] [09:53:53.237] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11912:37212:0126/095358.994:ERROR:device_event_log_impl.cc(196)] [09:53:58.983] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11912:37212:0126/095405.485:ERROR:device_event_log_impl.cc(196)] [09:54:05.481] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11912:37212:0126/101519.383:ERROR:device_event_log_impl.cc(196)] [10:15:19.262] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11912:37212:0126/101527.052:ERROR:device_event_log_impl.cc(196)] [10:15:26.821] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)

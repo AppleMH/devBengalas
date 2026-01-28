@@ -1,0 +1,5 @@
+[8024:36872:0126/010909.541:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[8024:36872:0126/010909.688:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[8024:36872:0126/010928.054:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[13068:33136:0126/010932.518:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-1B9E1CA50B03BA8068795E99B5E4FCDB will be ignored
+[8024:36872:0126/012831.490:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

@@ -1,0 +1,17 @@
+[11364:7828:0125/191750.198:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[11364:7828:0125/191755.028:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[11364:7828:0125/191834.408:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[29344:26256:0125/191853.524:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-8A9CD0EBC2FCD8C79111899E17ADAA24 will be ignored
+[11364:2596:0125/191859.672:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[11364:7828:0125/191901.298:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[11364:7828:0125/191901.298:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[11364:7828:0125/191901.298:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[11364:7828:0125/191901.298:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[11364:2596:0125/191901.301:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[24448:37404:0125/192117.659:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[11364:7828:0125/195227.290:ERROR:device_event_log_impl.cc(196)] [19:52:27.194] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[24448:37404:0125/195227.296:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[11364:7828:0125/210849.739:ERROR:device_event_log_impl.cc(196)] [21:08:49.538] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[11364:7828:0125/210901.006:ERROR:device_event_log_impl.cc(196)] [21:09:00.920] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[24448:37404:0125/210901.011:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[11364:7828:0125/222002.386:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
